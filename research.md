@@ -10,15 +10,21 @@ key: page-research
 Thank you to NSFC, NSFC-SD, NSFC-QD, Huawei, Tencent, and Bitmain for their generous support. 
 ### ongoing
 
-
 - 主动安全门限签名（Active-Secure Threshold Signature）<br>
   Natural Science Foundation of Shandong Province, China (grant No. ZR2026QB26)
 - 具有鲁棒性的自适应安全门限签名构造方法研究 (Adaptive-Secure Threshold Signatures with Robustness)<br>
   Natural Science Foundation of China (grant No. 62472255)
-  
+- 智能体认证与授权<br> 
+ National Key Research and Development Program of China (grant No. 2026YF)
+- 协议形式化验证<br> 
+ National Key Research and Development Program of China (grant No. 2026YF)
+- 智能体认证与授权<br> 
+ 国网委托课题
+- 量子密钥分发与后量子密钥迁移 <br> 
+ 国网委托课题
 
 ### done
-- （Sigma安全智算与认证创新团队）自适应安全门限签名的实用化构造研究 (Adaptive-Secure Threshold Signatures) <br>
+- [Sigma安全智算与认证创新团队] 自适应安全门限签名的实用化构造研究 (Adaptive-Secure Threshold Signatures) <br>
   山东省高等学校青创科技支持计划 Youth Innovation Team of Shandong Province (grant No. 2024KJH179) 
 - National Key Research and Development Program of China (grant No. 2021YFA1000600)<br>
 - National Key Research and Development Program of China (grant No. 2022YFB2701700)<br>
