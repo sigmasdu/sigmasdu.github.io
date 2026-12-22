@@ -14,32 +14,32 @@ Thank you to NSFC, NSFC-SD, NSFC-QD, Huawei, Tencent, and Bitmain for their gene
   Natural Science Foundation of China (grant No. 62472255)
 - 基于隐私增强技术的口令安全认证机制研究 (Research on Password-based Authentication)<br>
   Natural Science Foundation of China (grant No. 62302271)
+- 主动安全门限签名（Active-Secure Threshold Signature）<br>
+  Natural Science Foundation of Shandong Province, China (grant No. ZR2026QB26)
+  
+
+### done
 - （Sigma安全智算与认证创新团队）自适应安全门限签名的实用化构造研究 (Adaptive-Secure Threshold Signatures) <br>
   山东省高等学校青创科技支持计划 Youth Innovation Team of Shandong Province (grant No. 2024KJH179) 
+- National Key Research and Development Program of China (grant No. 2021YFA1000600)<br>
+- National Key Research and Development Program of China (grant No. 2022YFB2701700)<br>
+- CCF-华为胡杨林基金可信计算 混合后量子迁移 <br>
+- CCF-华为胡杨林基金可信计算 异构TEE可信互联互通 <br>
+- CCF-腾讯犀牛鸟 智能体可信互通（grant No. CCF-Tencent RAGR20250129）<br>
 - 基于格密码的分布式随机信标生成机制研究 (Research on Distributed Random Beacon over Lattices)<br>
   Natural Science Foundation of Shandong Province, China (grant No. ZR2023MF045)
 - 工业互联网口令认证关键问题研究 (Research on Password-Authenticated Key Exchange for Industrial IoT)<br>
   Natural Science Foundation of Shandong Province, China (grant No. ZR2023QF088)
-- National Key Research and Development Program of China (grant No. 2021YFA1000600)<br>
-- CCF-腾讯犀牛鸟 智能体可信互通 
-
-
-### done
-- National Key Research and Development Program of China (grant No. 2022YFB2701700)<br>
-- CCF-华为胡杨林基金可信计算 异构TEE可信互联互通
 - 去中心化随机信标生成关键技术研究 (Cryptographic Techniques for Decentralized Randomness Generation)<br>
   Natural Science Foundation of Qingdao, China (grant No. 23-2-1-152-zyyd-jch)  
 - Department of Science&Technology of Shandong Province (grant No.SYS202201)<br>
 - Quan Cheng Laboratory (grant No. QCLZD202302)<br>
-- 基于格基全同态加密的密文安全计算研究 (Research on Secure Computing of Encrypted Data via Lattice-Based Fully Homomorphic Encryption) No. 61802214
+- 基于格基全同态加密的密文安全计算研究 (Research on Secure Computing of Encrypted Data via Lattice-Based Fully Homomorphic Encryption) No. 61802214<br>
 	National Natural Science Foundation of China, NSFC.
-- 基于格的受限伪随机函数关键问题研究 (Research on Constrained PRF over lattices) No. ZR2019BF009
+- 基于格的受限伪随机函数关键问题研究 (Research on Constrained PRF over lattices) No. ZR2019BF009<br>
 	National Natural Science Foundation of Shandong Province, China.
-- 基于格密码的可验证伪随机函数安全计算研究 (Research on VRF over lattices) No. 19-6-2-cg
+- 基于格密码的可验证伪随机函数安全计算研究 (Research on VRF over lattices) No. 19-6-2-cg<br>
 	Qingdao Applied Foundational Research Program, China
-
-
-
 
 
 ## 全同态加密与安全计算领域
