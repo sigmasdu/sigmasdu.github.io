@@ -10,12 +10,11 @@ key: page-research
 Thank you to NSFC, NSFC-SD, NSFC-QD, Huawei, Tencent, and Bitmain for their generous support. 
 ### ongoing
 
-- 具有鲁棒性的自适应安全门限签名构造方法研究 (Adaptive-Secure Threshold Signatures with Robustness)<br>
-  Natural Science Foundation of China (grant No. 62472255)
-- 基于隐私增强技术的口令安全认证机制研究 (Research on Password-based Authentication)<br>
-  Natural Science Foundation of China (grant No. 62302271)
+
 - 主动安全门限签名（Active-Secure Threshold Signature）<br>
   Natural Science Foundation of Shandong Province, China (grant No. ZR2026QB26)
+- 具有鲁棒性的自适应安全门限签名构造方法研究 (Adaptive-Secure Threshold Signatures with Robustness)<br>
+  Natural Science Foundation of China (grant No. 62472255)
   
 
 ### done
@@ -23,6 +22,8 @@ Thank you to NSFC, NSFC-SD, NSFC-QD, Huawei, Tencent, and Bitmain for their gene
   山东省高等学校青创科技支持计划 Youth Innovation Team of Shandong Province (grant No. 2024KJH179) 
 - National Key Research and Development Program of China (grant No. 2021YFA1000600)<br>
 - National Key Research and Development Program of China (grant No. 2022YFB2701700)<br>
+- 基于隐私增强技术的口令安全认证机制研究 (Research on Password-based Authentication)<br>
+  Natural Science Foundation of China (grant No. 62302271)
 - CCF-华为胡杨林基金可信计算 混合后量子迁移 <br>
 - CCF-华为胡杨林基金可信计算 异构TEE可信互联互通 <br>
 - CCF-腾讯犀牛鸟 智能体可信互通（grant No. CCF-Tencent RAGR20250129）<br>
